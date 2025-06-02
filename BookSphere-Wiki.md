@@ -57,9 +57,6 @@ npm ci
 <p>Configuration:</p>
 <ul>
 <li>
-<p>Located in <code inline="">src/app/keycloak/keycloak.config.ts</code></p>
-</li>
-<li>
 <p>Adjust the realm, client ID, and URL according to your Keycloak instance</p>
 </li>
 </ul>
@@ -76,13 +73,13 @@ npm ci
 <h2>🗂️ Project Structure</h2>
 <pre><code class="language-plaintext">src/
   app/
-    adjust/       # Adjust existing books
-    create/       # Create new books
-    detail/       # Book detail view
-    shared/       # Shared components &amp; services
-    auth/         # Keycloak integration
-  assets/
-  environments/   # Environment configs
+    app/          # Components
+    pages/
+         adjust/       # Adjust existing books
+         create/       # Create new books
+         detail/       # Book detail view
+         shared/       # Shared components &amp; services
+         auth/         # Keycloak integration
 cypress/
   e2e/            # Cypress E2E test specs
 </code></pre>
@@ -127,7 +124,7 @@ Route | Purpose
 <p>Run Cypress tests</p>
 </li>
 </ul>
-<p>Workflow defined in <code inline="">.github/workflows/e2e.yml</code></p>
+<p>Workflow defined in <code inline="">.github/workflows/ci.yml</code></p>
 <p>Branch protection ensures:</p>
 <ul>
 <li>
@@ -166,7 +163,7 @@ git push origin feature/my-feature
 </blockquote>
 <hr>
 <h2>🧾 License</h2>
-<p>This project is licensed under the <a href="https://chatgpt.com/blob/main/LICENSE">MIT License</a>.</p>
+<p>This project is licensed.</p>
 <hr>
 <h2>📬 Contact</h2>
 <p>For questions or support, feel free to open an issue on GitHub.</p>
