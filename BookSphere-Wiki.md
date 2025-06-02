@@ -75,11 +75,14 @@ npm ci
   app/
     app/          # Components
     pages/
-         adjust/       # Adjust existing books
-         create/       # Create new books
-         detail/       # Book detail view
-         shared/       # Shared components &amp; services
-         auth/         # Keycloak integration
+         home/       # Home
+         list/       # List all books
+         detail/     # Book detail view
+         login/      # Loginpage
+         redirect/   # redirection like "page not found"
+         user/       # user-informations
+    rest/            # Files & Pages for Rest
+    security/         # Keycloak 
 cypress/
   e2e/            # Cypress E2E test specs
 </code></pre>
