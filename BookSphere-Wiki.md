@@ -91,11 +91,16 @@ cypress/
 
 Route | Purpose
 -- | --
-/login | Login with Keycloak
-/home | Book overview
+/login  | Login with Keycloak
+/home   | BookSphere main page
+/search | Search a specific book
+/list   | Get all Books in the database
 /adjust | Modify book entries
 /create | Create new books
+/user   | Display user informations (require login)
 /detail/:id | View book details
+/access-denied | If user does not have specific "admin"-rights
+/**     | Page is not existing
 
 
 <hr>
