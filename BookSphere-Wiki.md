@@ -178,4 +178,4 @@ git push origin feature/my-feature
 <hr>
 <p><em>Thank you for using and contributing to BookSphere!</em></p></body></html><!--EndFragment-->
 </body>
-</html># BookSphere Wiki
+</html>
